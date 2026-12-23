@@ -1,0 +1,6 @@
+# Output of make_figures.py
+figures/
+
+__pycache__/
+.ipynb_checkpoints/
+.venv/

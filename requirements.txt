@@ -1,0 +1,6 @@
+# Versions with which the stored records are reproduced to the last digit (Python 3.14).
+# scipy 1.15 is the oldest release with every function used here.
+numpy==2.5.1
+scipy==1.18.0
+numba==0.67.0
+matplotlib==3.11.1
