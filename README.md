@@ -90,3 +90,7 @@ Every random number comes from a fixed seed that depends on the profile, so the 
 `data/20190101_prof.nc` holds the Argo profiles of 1 January 2019 in the Indian Ocean, as distributed by the Global Data Assembly Centre in France ([doi:10.17882/42182](https://doi.org/10.17882/42182)) under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license. The file is unchanged. These data were collected and made freely available by the International Argo Program and the national programs that contribute to it (https://argo.ucsd.edu, https://www.ocean-ops.org). The Argo Program is part of the Global Ocean Observing System. Of the 68 profiles, 60 pass the quality control.
 
 `data/hopf_curve.csv` and `data/neimark_sacker_curve.csv` are the curves of Figure 3, computed with MatCont. `data/torus_initial_condition.csv` is the initial condition of Figure 4.
+
+## License
+
+The code is distributed under the MIT license (see `LICENSE`). The Argo file in `data/` keeps its own license, CC BY 4.0.
